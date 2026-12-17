@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 48,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b48.exe",
-  "notes": "Polish PDF & HTML reports: red ERROR pill badge + min Severity column width, deduplicate repeated Windows Update History entries (xN), structured System Snapshot & Hardware Health PDF tables, clean Full scan 'Never completed' & 'Automated (Datto RMM)' labels, and branded Solutions IT logo in standalone IR-Report.html",
+  "build": 49,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b49.exe",
+  "notes": "Remove -ExecutionPolicy Bypass from inline PowerShell calls to reduce Defender heuristics; add 6 Network tools (Telnet/Banner Grab, 18-Port Scanner, HTTP/TLS Check, WHOIS/PTR, IPv4 Routes & ARP, and Live Continuous Ping)",
   "force_update": false,
-  "sha256": "513422fcb1fa2f1eceef8d015cd268e8f93a1f27f9f4ec3aa6af3a91b571d75c",
-  "installer_sha256": "513422fcb1fa2f1eceef8d015cd268e8f93a1f27f9f4ec3aa6af3a91b571d75c",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b48.exe",
-  "portable_sha256": "4c1cad003a1d6d80471c8ee65950cdf76b90a024e24b15aee61c4978c7459281"
+  "sha256": "c03df39480610167840ae4b4e8b53aaaeda6e993d2f6c19a4a59ddad09e04061",
+  "installer_sha256": "c03df39480610167840ae4b4e8b53aaaeda6e993d2f6c19a4a59ddad09e04061",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b49.exe",
+  "portable_sha256": "7ef7e566a99e0392a9d531c26a80ef62f5b6ca02230ca1e8540ffa1ae7c0cc2d"
 }
