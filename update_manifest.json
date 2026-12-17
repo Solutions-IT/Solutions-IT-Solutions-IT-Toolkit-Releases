@@ -1,7 +1,7 @@
 {
   "version": "240.0",
-  "build": 26,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b26.exe",
-  "notes": "v240.0 build 26: Full Hardware Inventory (BIOS/Motherboard/TPM/Secure Boot, RAM slots, GPUs & Displays, Monitors/Cameras/Audio/BT peripherals, powercfg battery health fallback, Device Manager error descriptions) + build number shown in Settings, Update Banner, and Setup wizard",
+  "build": 27,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b27.exe",
+  "notes": "v240.0 build 27: Fix soldered LPDDR5x memory channel display (compact 2-col grid + total GB) and non-admin TPM status display",
   "force_update": false
 }
