@@ -1,7 +1,7 @@
 {
-  "version": "239.0",
-  "build": 22,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v239.0/SITTOOLKIT-Setup-239.0.b22.exe",
-  "notes": "v239.0 build 22: Full-height results console in Quick Fixes and Network Toolkit",
+  "version": "240.0",
+  "build": 23,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b23.exe",
+  "notes": "v240.0: Engineer Workbench (Admin Portals Quick-Launcher + Ctrl+K, 1-Click PC Provisioning Profiles, Cryptographic Password & Passphrase Generator, Ticket Scratchpad & L2/L3 Escalation Pack Export), Fast Windows Event Log Searcher, and Live Team Script Sync",
   "force_update": false
 }
