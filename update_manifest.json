@@ -1,7 +1,9 @@
 {
-  "version": "242.0",
-  "build": 40,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v242.0/SITTOOLKIT-Setup-242.0.b40.exe",
-  "notes": "Audit hardening: enforce backend requireUnlocked() lock across all privileged Wails endpoints, require explicit __ALL__ sentinel in InstallWindowsUpdates, add NTFS reparse-point guard to AI model dirSizeCapped, and remove hardcoded PDF version fallback",
-  "force_update": false
+  "version": "243.0",
+  "build": 41,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b41.exe",
+  "notes": "Datto RMM Remote Fleet (API v2, remote Toolkit jobs), headless --cli commands, profile-aware scans under SYSTEM, SHA-256 verified component updates",
+  "force_update": false,
+  "sha256": "9b217ed59a8d36b35104a146fb9912b97909cd1b6c7242bd87a3ea7f8e98b003",
+  "installer_sha256": "9b217ed59a8d36b35104a146fb9912b97909cd1b6c7242bd87a3ea7f8e98b003"
 }
