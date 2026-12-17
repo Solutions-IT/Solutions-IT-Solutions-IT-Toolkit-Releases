@@ -1,7 +1,7 @@
 {
   "version": "240.0",
-  "build": 23,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b23.exe",
-  "notes": "v240.0: Engineer Workbench (Admin Portals Quick-Launcher + Ctrl+K, 1-Click PC Provisioning Profiles, Cryptographic Password & Passphrase Generator, Ticket Scratchpad & L2/L3 Escalation Pack Export), Fast Windows Event Log Searcher, and Live Team Script Sync",
+  "build": 24,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b24.exe",
+  "notes": "v240.0 build 24: Selectable Themes (Solutions Dark, Midnight OLED, Nord Slate, SecOps Terminal, Daylight Light, High Contrast), Accent Color override, UI & Code Font selectors, Compact/Comfortable/Large density, Collapsible Slim Sidebar, Default Startup Tab, and Ctrl+K theme switching",
   "force_update": false
 }
