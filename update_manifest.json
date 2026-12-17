@@ -1,7 +1,7 @@
 {
   "version": "240.0",
-  "build": 33,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b33.exe",
-  "notes": "v240.0 build 33: Added 18 fleet software packages (FortiClient VPN, SonicWall NetExtender, WireGuard, Splashtop, VC++ x64/x86, .NET 8/10, WebView2, SQL ODBC 17, Java 8, OneDrive, Adobe CC, Audacity, Win11 Assistant, Dell Command Update, Poly Lens, Lenovo System Update)",
+  "build": 34,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b34.exe",
+  "notes": "v240.0 build 34: Expandable auto-scrolling Software Install/Update Log panel fills remaining space",
   "force_update": false
 }
