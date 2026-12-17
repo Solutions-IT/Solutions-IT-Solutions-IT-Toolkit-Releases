@@ -1,7 +1,7 @@
 {
   "version": "242.0",
-  "build": 39,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v242.0/SITTOOLKIT-Setup-242.0.b39.exe",
-  "notes": "Replace headless Edge PDF export with instant pure-Go branded PDF engine (go-pdf/fpdf) with embedded Solutions IT logo \u2014 eliminates Edge IPC pipe errors and works 100% offline in <150ms",
+  "build": 40,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v242.0/SITTOOLKIT-Setup-242.0.b40.exe",
+  "notes": "Audit hardening: enforce backend requireUnlocked() lock across all privileged Wails endpoints, require explicit __ALL__ sentinel in InstallWindowsUpdates, add NTFS reparse-point guard to AI model dirSizeCapped, and remove hardcoded PDF version fallback",
   "force_update": false
 }
