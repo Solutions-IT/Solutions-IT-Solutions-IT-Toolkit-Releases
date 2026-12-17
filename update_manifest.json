@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 46,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b46.exe",
-  "notes": "Executive polish for report.pdf (multi-row 4-col KPI grid with auto-fit text, rounded table status pills, dark executive headers, clean Datto RMM collector name) and report.html (embedded Solutions IT logo, Light/Dark & Print toggles, Overall Verdict pill, color-coded KPIs, live tab badges, 2x2 Executive Summary Overview, and collapsible Evidence Files drawer)",
+  "build": 47,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b47.exe",
+  "notes": "Add Critical/Error Event Logs (deduplicated xN), Top 15 Processes, Key MSP & Core Services, and Public IP/Wi-Fi Network Summary to report.pdf, report.html (new Events & Perf tab), and JSON artifacts",
   "force_update": false,
-  "sha256": "bbb18d39522ba2707791601c87221addc627062f0816173b510211b731523419",
-  "installer_sha256": "bbb18d39522ba2707791601c87221addc627062f0816173b510211b731523419",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b46.exe",
-  "portable_sha256": "6b6b599c29bc481bae75b1c2967b62e81cd18b5ed9bbff26b4fef2362586f115"
+  "sha256": "0a45400dce892739948e62a9ccf8dc76b39361f77d5ba0f1bc05a8235537e3de",
+  "installer_sha256": "0a45400dce892739948e62a9ccf8dc76b39361f77d5ba0f1bc05a8235537e3de",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b47.exe",
+  "portable_sha256": "c4640ae83329fb812a11c90699f9551efd4c262a4392d60325af76840d199e1e"
 }
