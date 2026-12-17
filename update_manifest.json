@@ -1,0 +1,7 @@
+{
+  "version": "236.12",
+  "build": 16,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v236.12/SITTOOLKIT-Setup-236.12.b16.exe",
+  "notes": "Add Enable-WireGuardNonAdmin script, incremental script seed sync, migrate to Solutions-IT repos",
+  "force_update": false
+}
