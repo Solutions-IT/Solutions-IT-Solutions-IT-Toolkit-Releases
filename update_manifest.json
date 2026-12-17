@@ -1,7 +1,7 @@
 {
   "version": "240.0",
-  "build": 25,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b25.exe",
-  "notes": "v240.0 build 25: MSP Stack Portals (Autotask, Datto RMM, Huntress, KaseyaOne, UniFi, Meraki, FortiCloud), MSP Agent Health Check, Network Hardware CLI Cheat Sheet (FortiGate/Cisco/UniFi/Meraki), Autotask Ticket Template, and Launch App option at end of Setup",
+  "build": 26,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b26.exe",
+  "notes": "v240.0 build 26: Full Hardware Inventory (BIOS/Motherboard/TPM/Secure Boot, RAM slots, GPUs & Displays, Monitors/Cameras/Audio/BT peripherals, powercfg battery health fallback, Device Manager error descriptions) + build number shown in Settings, Update Banner, and Setup wizard",
   "force_update": false
 }
