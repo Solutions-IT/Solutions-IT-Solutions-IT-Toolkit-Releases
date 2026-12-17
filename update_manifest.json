@@ -1,7 +1,7 @@
 {
   "version": "240.0",
-  "build": 31,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b31.exe",
-  "notes": "v240.0 build 31: Audit hardening \u2014 NTFS reparse/junction guard in ScanDiskSpace, parallel ExportEscalationPack, preserve local edits in SyncTeamScripts, validate startupTab in theme prefs, confirmations on PC Provisioning delete/run, bg-slate-900/50 theme coverage, remove deprecated strings.Title",
+  "build": 32,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b32.exe",
+  "notes": "v240.0 build 32: Redesigned IT Engineer User Guide \u2014 2-column scannable layout, readable text-sm bullets & numbered playbooks, role pills, deep-link Open buttons per feature, and Keyboard Shortcuts + Admin Elevation reference tables",
   "force_update": false
 }
