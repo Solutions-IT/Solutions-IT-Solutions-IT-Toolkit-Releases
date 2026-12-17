@@ -1,7 +1,7 @@
 {
   "version": "240.0",
-  "build": 29,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b29.exe",
-  "notes": "v240.0 build 29: Built-in searchable IT Engineer User Guide & Field Playbooks in bottom navigation bar",
+  "build": 30,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b30.exe",
+  "notes": "v240.0 build 30: Expanded Net CLI Workbench (63 FortiGate, Cisco IOS, UniFi SSH & Meraki Local/API v1 commands, search, category filters, 1-click SSH launcher) + Repos moved after Workbench",
   "force_update": false
 }
