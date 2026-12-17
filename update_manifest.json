@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 45,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b45.exe",
-  "notes": "Fix component auto-update: portable ITToolkit.exe update (SHA-256 verified copy, no installer execution) preferred, installer fallback unblocked; manifest adds portable_url/portable_sha256; rich AI/vuln/posture/WU report sections",
+  "build": 46,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b46.exe",
+  "notes": "Executive polish for report.pdf (multi-row 4-col KPI grid with auto-fit text, rounded table status pills, dark executive headers, clean Datto RMM collector name) and report.html (embedded Solutions IT logo, Light/Dark & Print toggles, Overall Verdict pill, color-coded KPIs, live tab badges, 2x2 Executive Summary Overview, and collapsible Evidence Files drawer)",
   "force_update": false,
-  "sha256": "3825c0560017d075cc7dec8490b86f2601d7f575fbeb2d08d4b9c3b9f3fb176a",
-  "installer_sha256": "3825c0560017d075cc7dec8490b86f2601d7f575fbeb2d08d4b9c3b9f3fb176a",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b45.exe",
-  "portable_sha256": "b937972b2efc4baa4501ca59454de15307f1322c845c4ef35843199307c39a83"
+  "sha256": "bbb18d39522ba2707791601c87221addc627062f0816173b510211b731523419",
+  "installer_sha256": "bbb18d39522ba2707791601c87221addc627062f0816173b510211b731523419",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b46.exe",
+  "portable_sha256": "6b6b599c29bc481bae75b1c2967b62e81cd18b5ed9bbff26b4fef2362586f115"
 }
