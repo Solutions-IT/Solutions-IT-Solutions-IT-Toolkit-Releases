@@ -1,7 +1,7 @@
 {
   "version": "241.0",
-  "build": 35,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v241.0/SITTOOLKIT-Setup-241.0.b35.exe",
-  "notes": "v241.0: Local Endpoint CVE & Patch Scanner (OS KB age, Winget outdated apps, CISA KEV cross-reference & 1-click patching) + Native Windows Update Manager (scan/install pending updates, Succeeded/Failed history with HResult codes, patch report)",
+  "build": 36,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v241.0/SITTOOLKIT-Setup-241.0.b36.exe",
+  "notes": "Add engineer passphrase lock screen (PBKDF2-HMAC-SHA256), 30-min idle auto-lock, and 1-click top-bar Lock button (Ctrl+Shift+L)",
   "force_update": false
 }
