@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 49,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b49.exe",
-  "notes": "Remove -ExecutionPolicy Bypass from inline PowerShell calls to reduce Defender heuristics; add 6 Network tools (Telnet/Banner Grab, 18-Port Scanner, HTTP/TLS Check, WHOIS/PTR, IPv4 Routes & ARP, and Live Continuous Ping)",
+  "build": 50,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b50.exe",
+  "notes": "Add live streaming Winget Patch Output console and 1-click Patch All (N) button to SecOps Vuln Scan tab",
   "force_update": false,
-  "sha256": "c03df39480610167840ae4b4e8b53aaaeda6e993d2f6c19a4a59ddad09e04061",
-  "installer_sha256": "c03df39480610167840ae4b4e8b53aaaeda6e993d2f6c19a4a59ddad09e04061",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b49.exe",
-  "portable_sha256": "7ef7e566a99e0392a9d531c26a80ef62f5b6ca02230ca1e8540ffa1ae7c0cc2d"
+  "sha256": "2224d73012a64e1bd10cc0bba8b22b7875e02391b424129f711e9affe72c189f",
+  "installer_sha256": "2224d73012a64e1bd10cc0bba8b22b7875e02391b424129f711e9affe72c189f",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b50.exe",
+  "portable_sha256": "efff64ee0cf17bcab0a30cb3e97dc21c5abc0554fac6bc87ccceefaccc26b116"
 }
