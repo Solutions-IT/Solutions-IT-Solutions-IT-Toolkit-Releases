@@ -1,7 +1,7 @@
 {
   "version": "240.0",
-  "build": 24,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b24.exe",
-  "notes": "v240.0 build 24: Selectable Themes (Solutions Dark, Midnight OLED, Nord Slate, SecOps Terminal, Daylight Light, High Contrast), Accent Color override, UI & Code Font selectors, Compact/Comfortable/Large density, Collapsible Slim Sidebar, Default Startup Tab, and Ctrl+K theme switching",
+  "build": 25,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b25.exe",
+  "notes": "v240.0 build 25: MSP Stack Portals (Autotask, Datto RMM, Huntress, KaseyaOne, UniFi, Meraki, FortiCloud), MSP Agent Health Check, Network Hardware CLI Cheat Sheet (FortiGate/Cisco/UniFi/Meraki), Autotask Ticket Template, and Launch App option at end of Setup",
   "force_update": false
 }
