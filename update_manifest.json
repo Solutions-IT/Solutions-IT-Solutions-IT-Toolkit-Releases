@@ -1,7 +1,7 @@
 {
-  "version": "237.0",
-  "build": 17,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v237.0/SITTOOLKIT-Setup-237.0.b17.exe",
-  "notes": "v237.0: Auto-update on launch, Software-first sidebar, Command Palette (Ctrl+K), Admin/Online status bar, 2-col Repos grid, Software Update All & silent install, interactive Script Runner (params/Admin/WinRM), Live Diagnostics & Network Toolkit, SecOps (IR Triage, Domain/TLS, Email Headers, IOC/Hasher), Portable USB Kit Builder, and Audit Log",
+  "version": "238.0",
+  "build": 18,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v238.0/SITTOOLKIT-Setup-238.0.b18.exe",
+  "notes": "v238.0: Expanded SecOps suite (Decoder/CyberChef Lite, Defender/Sentinel KQL Library, Bulk IOC Extractor, Endpoint Security Posture Scorecard, Live Persistence & TCP Connections Hunt, CVE & CISA KEV Lookup) + code review hardening (runner param validation & quoted silent args, x509 TLS trust verification, header domain/IP fixes, io.LimitReader caps, __pycache__ untracked)",
   "force_update": false
 }
