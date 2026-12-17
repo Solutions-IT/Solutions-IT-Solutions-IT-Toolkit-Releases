@@ -1,7 +1,7 @@
 {
   "version": "240.0",
-  "build": 28,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b28.exe",
-  "notes": "v240.0 build 28: Structured Event Logs viewer with System+Application combined log, Group Duplicates (xN), click-to-expand, per-event Copy, and Recent Error Event Logs Quick Fix routing",
+  "build": 29,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b29.exe",
+  "notes": "v240.0 build 29: Built-in searchable IT Engineer User Guide & Field Playbooks in bottom navigation bar",
   "force_update": false
 }
