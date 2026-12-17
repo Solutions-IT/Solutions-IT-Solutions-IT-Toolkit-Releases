@@ -1,9 +1,9 @@
 {
   "version": "243.0",
-  "build": 42,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b42.exe",
-  "notes": "Datto RMM endpoint report component: one --cli report generates report.html, health-summary.json, snapshot/hardware, all IR artifacts and report.zip in a local folder (retrieve via Web Remote File Transfer); SHA-256 verified auto-update; Datto API integration removed",
+  "build": 43,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b43.exe",
+  "notes": "SecOps Defender tab (status, exclusions, ASR, threats, events, PDF); report generates single tabbed report.html + branded report.pdf + defender files; snapshot/hardware retry + sequential grouping; cleanup",
   "force_update": false,
-  "sha256": "7b64ca8cc8e6791e00559c23564a11cef4fd3707079fa79aeeba570f94ac38e8",
-  "installer_sha256": "7b64ca8cc8e6791e00559c23564a11cef4fd3707079fa79aeeba570f94ac38e8"
+  "sha256": "2a58e3344651b4fa9b90694b61c9bf9b0386a236d4a0789775ca2b19e1aec4c2",
+  "installer_sha256": "2a58e3344651b4fa9b90694b61c9bf9b0386a236d4a0789775ca2b19e1aec4c2"
 }
