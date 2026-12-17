@@ -1,9 +1,11 @@
 {
   "version": "243.0",
-  "build": 44,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b44.exe",
-  "notes": "Rich report sections: structured AI audit, vulnerability/KEV, posture, Windows Update in tabbed report.html + branded report.pdf + JSON/MD files; Defender false-positive triage red-flag fixes; report sequencing/retry",
+  "build": 45,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b45.exe",
+  "notes": "Fix component auto-update: portable ITToolkit.exe update (SHA-256 verified copy, no installer execution) preferred, installer fallback unblocked; manifest adds portable_url/portable_sha256; rich AI/vuln/posture/WU report sections",
   "force_update": false,
-  "sha256": "c67e5a511e63932d13c7c9972c17b5bce5f3234f2a376c575c3d06365e4dae8c",
-  "installer_sha256": "c67e5a511e63932d13c7c9972c17b5bce5f3234f2a376c575c3d06365e4dae8c"
+  "sha256": "3825c0560017d075cc7dec8490b86f2601d7f575fbeb2d08d4b9c3b9f3fb176a",
+  "installer_sha256": "3825c0560017d075cc7dec8490b86f2601d7f575fbeb2d08d4b9c3b9f3fb176a",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b45.exe",
+  "portable_sha256": "b937972b2efc4baa4501ca59454de15307f1322c845c4ef35843199307c39a83"
 }
