@@ -1,7 +1,7 @@
 {
   "version": "239.0",
-  "build": 20,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v239.0/SITTOOLKIT-Setup-239.0.b20.exe",
-  "notes": "v239.0: 8 new Quick Fixes (OneDrive reset, Teams cache clear, Intune MDM sync, Hard-clear Print Queue, NTP sync, Clean Temp, DISM/SFC check, Outlook OST check), Hardware & Peripherals Health (Battery wear, SMART/NVMe disks, Device errors, Printers & Drives), Processes/Services/Disk Space Manager, and Remote Host Quick-Connect (RDP, CompMgmt, C$ Share, WinRM PS, Admin Ports)",
+  "build": 21,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v239.0/SITTOOLKIT-Setup-239.0.b21.exe",
+  "notes": "v239.0 build 21: Instant update detection on launch (fresh cache-buster + no-cache header)",
   "force_update": false
 }
