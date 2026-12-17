@@ -1,7 +1,7 @@
 {
   "version": "242.0",
-  "build": 37,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v242.0/SITTOOLKIT-Setup-242.0.b37.exe",
-  "notes": "Upgraded 16-artifact parallel IR Forensic Triage with automated red flags & offline interactive HTML report, new AI Security & Shadow AI Endpoint Auditor, Solutions IT branded PDF report export across SecOps & Diagnostics, and updated User Guide",
+  "build": 38,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v242.0/SITTOOLKIT-Setup-242.0.b38.exe",
+  "notes": "Upgrade AI Security & Shadow AI Auditor to 7 detection layers: Store/MSIX AI apps, live AI processes, agent workspaces & CLIs (Antigravity/Gemini/Claude/Codex/Cursor/Ollama), IDE AI extensions, 30-day Cloud Shadow AI browser history & DNS cache across all profiles, local LLM caches, and Chrome/M365 AI policies",
   "force_update": false
 }
