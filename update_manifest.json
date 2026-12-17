@@ -1,7 +1,7 @@
 {
   "version": "242.0",
-  "build": 38,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v242.0/SITTOOLKIT-Setup-242.0.b38.exe",
-  "notes": "Upgrade AI Security & Shadow AI Auditor to 7 detection layers: Store/MSIX AI apps, live AI processes, agent workspaces & CLIs (Antigravity/Gemini/Claude/Codex/Cursor/Ollama), IDE AI extensions, 30-day Cloud Shadow AI browser history & DNS cache across all profiles, local LLM caches, and Chrome/M365 AI policies",
+  "build": 39,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v242.0/SITTOOLKIT-Setup-242.0.b39.exe",
+  "notes": "Replace headless Edge PDF export with instant pure-Go branded PDF engine (go-pdf/fpdf) with embedded Solutions IT logo \u2014 eliminates Edge IPC pipe errors and works 100% offline in <150ms",
   "force_update": false
 }
