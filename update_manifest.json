@@ -1,7 +1,7 @@
 {
   "version": "239.0",
-  "build": 21,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v239.0/SITTOOLKIT-Setup-239.0.b21.exe",
-  "notes": "v239.0 build 21: Instant update detection on launch (fresh cache-buster + no-cache header)",
+  "build": 22,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v239.0/SITTOOLKIT-Setup-239.0.b22.exe",
+  "notes": "v239.0 build 22: Full-height results console in Quick Fixes and Network Toolkit",
   "force_update": false
 }
