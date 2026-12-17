@@ -1,7 +1,7 @@
 {
-  "version": "240.0",
-  "build": 34,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v240.0/SITTOOLKIT-Setup-240.0.b34.exe",
-  "notes": "v240.0 build 34: Expandable auto-scrolling Software Install/Update Log panel fills remaining space",
+  "version": "241.0",
+  "build": 35,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v241.0/SITTOOLKIT-Setup-241.0.b35.exe",
+  "notes": "v241.0: Local Endpoint CVE & Patch Scanner (OS KB age, Winget outdated apps, CISA KEV cross-reference & 1-click patching) + Native Windows Update Manager (scan/install pending updates, Succeeded/Failed history with HResult codes, patch report)",
   "force_update": false
 }
