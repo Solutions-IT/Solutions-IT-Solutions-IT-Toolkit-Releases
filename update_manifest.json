@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 50,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b50.exe",
-  "notes": "Add live streaming Winget Patch Output console and 1-click Patch All (N) button to SecOps Vuln Scan tab",
+  "build": 51,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b51.exe",
+  "notes": "Polish report.html UI: balanced KPI grids + color-coded AI/Posture KPIs, true 2x2 Overview summary cards, fixed Events & Perf column wrapping, consistent rounded pill badges across all tables, live search filters, Forensics Expand/Collapse/Copy controls, and dark-themed scrollbars",
   "force_update": false,
-  "sha256": "2224d73012a64e1bd10cc0bba8b22b7875e02391b424129f711e9affe72c189f",
-  "installer_sha256": "2224d73012a64e1bd10cc0bba8b22b7875e02391b424129f711e9affe72c189f",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b50.exe",
-  "portable_sha256": "efff64ee0cf17bcab0a30cb3e97dc21c5abc0554fac6bc87ccceefaccc26b116"
+  "sha256": "d18d584eb9229eee8d1eaeaec55da687e8964ada2f0ad40c0d28b410ed78b50c",
+  "installer_sha256": "d18d584eb9229eee8d1eaeaec55da687e8964ada2f0ad40c0d28b410ed78b50c",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b51.exe",
+  "portable_sha256": "c83ce83521d8f6c7fef82d604c1ecf42333d88ed784197b81e424f0a7f3f4058"
 }
