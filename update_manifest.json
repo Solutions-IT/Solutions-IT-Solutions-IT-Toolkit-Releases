@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 55,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b55.exe",
-  "notes": "v243.0 build 55: Updated built-in User Guide with Server Roles & Deep Endpoint Health, 6 new Network tools, Windows Defender tab, Vuln Scan Patch All & live output, pure-Go PDF engine, and Datto RMM --cli report documentation.",
+  "build": 56,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b56.exe",
+  "notes": "v243.0 build 56: Upgraded IR Triage with Rogue RMM/Tunnel detector, Lateral Movement/Event 7045/1102/4625/4720/4732 timeline, VSS & Prefetch execution history, Server Roles & Health option, Ransomware/BEC preset, Ticket/Client/Notes chain-of-custody stamping, live collector completion pills, and Recent Triage Reports history.",
   "force_update": false,
-  "sha256": "0af0c76205fc36105642fba5e671b1414d47aa73ee48d6e992561222e0466413",
-  "installer_sha256": "0af0c76205fc36105642fba5e671b1414d47aa73ee48d6e992561222e0466413",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b55.exe",
-  "portable_sha256": "7b39a1733e0b86d32e4287fb4fccfab46b0ec4f6306e61cd6da38c0fc2cc1f0e"
+  "sha256": "50c36c1021617adc06c6f8f8ebe30288495848b480e54a0c0eedde817ff89e2d",
+  "installer_sha256": "50c36c1021617adc06c6f8f8ebe30288495848b480e54a0c0eedde817ff89e2d",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b56.exe",
+  "portable_sha256": "e33383144156705a527252f254fd4a911e6e835825929e9c6d1ecfad65d932b9"
 }
