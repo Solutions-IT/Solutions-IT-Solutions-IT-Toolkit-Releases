@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 52,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b52.exe",
-  "notes": "Add C:\\Users Disk Space Top Folders & Largest Files (>=50MB) with 20s timeout guard to --cli report (report.pdf, report.html Events & Perf tab, and disk_space.json)",
+  "build": 53,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b53.exe",
+  "notes": "v243.0 build 53: Auto-detected Server Roles (AD DS, DNS, DHCP, Hyper-V, IIS, File/DFS, SQL, RDS, Print) & Deep Endpoint Health (Domain/Entra/PRT, BSOD/Minidumps, Cert Expiry, NTP, VSS Writers, M365 OST/PST) in UI and CLI HTML/PDF reports.",
   "force_update": false,
-  "sha256": "91e57131fac27f3cd571fd563564fb3e92311ba785d37545b2bd4368d038c83d",
-  "installer_sha256": "91e57131fac27f3cd571fd563564fb3e92311ba785d37545b2bd4368d038c83d",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b52.exe",
-  "portable_sha256": "232947cda20d19c043ac336b2031659d66e50bbe671cc3cffc7cd8e831a8aad3"
+  "sha256": "3aa7e6116e27b717360473da01fd90993a82e112a40e157d9464d7cf1cee6f02",
+  "installer_sha256": "3aa7e6116e27b717360473da01fd90993a82e112a40e157d9464d7cf1cee6f02",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b53.exe",
+  "portable_sha256": "6a2373fdaa0ec6e8d69191e78688198bfdd18bfc88d57ffb5f4bd000ab0fab98"
 }
