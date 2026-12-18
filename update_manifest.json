@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 54,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b54.exe",
-  "notes": "v243.0 build 54: Add Roles & Health summary to Datto RMM stdout/JSON and fix Defender 0d signature/scan false-pass when WinDefend is inactive on Windows Server.",
+  "build": 55,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b55.exe",
+  "notes": "v243.0 build 55: Updated built-in User Guide with Server Roles & Deep Endpoint Health, 6 new Network tools, Windows Defender tab, Vuln Scan Patch All & live output, pure-Go PDF engine, and Datto RMM --cli report documentation.",
   "force_update": false,
-  "sha256": "e25250551e62613e2e9627ba2a7c18d3034a03a14637cdc16f14ac4b2839597a",
-  "installer_sha256": "e25250551e62613e2e9627ba2a7c18d3034a03a14637cdc16f14ac4b2839597a",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b54.exe",
-  "portable_sha256": "82cd56f34511d66d73708b6cc3ce6162be5dbb1e5d28a5bde6c8e21354bef4d3"
+  "sha256": "0af0c76205fc36105642fba5e671b1414d47aa73ee48d6e992561222e0466413",
+  "installer_sha256": "0af0c76205fc36105642fba5e671b1414d47aa73ee48d6e992561222e0466413",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b55.exe",
+  "portable_sha256": "7b39a1733e0b86d32e4287fb4fccfab46b0ec4f6306e61cd6da38c0fc2cc1f0e"
 }
