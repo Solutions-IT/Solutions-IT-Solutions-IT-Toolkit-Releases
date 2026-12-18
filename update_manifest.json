@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 53,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b53.exe",
-  "notes": "v243.0 build 53: Auto-detected Server Roles (AD DS, DNS, DHCP, Hyper-V, IIS, File/DFS, SQL, RDS, Print) & Deep Endpoint Health (Domain/Entra/PRT, BSOD/Minidumps, Cert Expiry, NTP, VSS Writers, M365 OST/PST) in UI and CLI HTML/PDF reports.",
+  "build": 54,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b54.exe",
+  "notes": "v243.0 build 54: Add Roles & Health summary to Datto RMM stdout/JSON and fix Defender 0d signature/scan false-pass when WinDefend is inactive on Windows Server.",
   "force_update": false,
-  "sha256": "3aa7e6116e27b717360473da01fd90993a82e112a40e157d9464d7cf1cee6f02",
-  "installer_sha256": "3aa7e6116e27b717360473da01fd90993a82e112a40e157d9464d7cf1cee6f02",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b53.exe",
-  "portable_sha256": "6a2373fdaa0ec6e8d69191e78688198bfdd18bfc88d57ffb5f4bd000ab0fab98"
+  "sha256": "e25250551e62613e2e9627ba2a7c18d3034a03a14637cdc16f14ac4b2839597a",
+  "installer_sha256": "e25250551e62613e2e9627ba2a7c18d3034a03a14637cdc16f14ac4b2839597a",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b54.exe",
+  "portable_sha256": "82cd56f34511d66d73708b6cc3ce6162be5dbb1e5d28a5bde6c8e21354bef4d3"
 }
