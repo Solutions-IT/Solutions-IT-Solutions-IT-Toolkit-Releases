@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 51,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b51.exe",
-  "notes": "Polish report.html UI: balanced KPI grids + color-coded AI/Posture KPIs, true 2x2 Overview summary cards, fixed Events & Perf column wrapping, consistent rounded pill badges across all tables, live search filters, Forensics Expand/Collapse/Copy controls, and dark-themed scrollbars",
+  "build": 52,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b52.exe",
+  "notes": "Add C:\\Users Disk Space Top Folders & Largest Files (>=50MB) with 20s timeout guard to --cli report (report.pdf, report.html Events & Perf tab, and disk_space.json)",
   "force_update": false,
-  "sha256": "d18d584eb9229eee8d1eaeaec55da687e8964ada2f0ad40c0d28b410ed78b50c",
-  "installer_sha256": "d18d584eb9229eee8d1eaeaec55da687e8964ada2f0ad40c0d28b410ed78b50c",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b51.exe",
-  "portable_sha256": "c83ce83521d8f6c7fef82d604c1ecf42333d88ed784197b81e424f0a7f3f4058"
+  "sha256": "91e57131fac27f3cd571fd563564fb3e92311ba785d37545b2bd4368d038c83d",
+  "installer_sha256": "91e57131fac27f3cd571fd563564fb3e92311ba785d37545b2bd4368d038c83d",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b52.exe",
+  "portable_sha256": "232947cda20d19c043ac336b2031659d66e50bbe671cc3cffc7cd8e831a8aad3"
 }
