@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 56,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b56.exe",
-  "notes": "v243.0 build 56: Upgraded IR Triage with Rogue RMM/Tunnel detector, Lateral Movement/Event 7045/1102/4625/4720/4732 timeline, VSS & Prefetch execution history, Server Roles & Health option, Ransomware/BEC preset, Ticket/Client/Notes chain-of-custody stamping, live collector completion pills, and Recent Triage Reports history.",
+  "build": 57,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b57.exe",
+  "notes": "v243.0 build 57: Executive PDF & interactive HTML reporting overhaul \u2014 dark navy executive PDF header banner with verdict pill, vector Executive Health Scorecard bars, inline storage/DHCP percentage bars, balanced 2x4 KPI grid, fixed orphaned table headers & pill color bleed, plus interactive HTML SVG donut gauges, click-to-sort tables, status filter chips, Client View toggle, and Copy Summary.",
   "force_update": false,
-  "sha256": "50c36c1021617adc06c6f8f8ebe30288495848b480e54a0c0eedde817ff89e2d",
-  "installer_sha256": "50c36c1021617adc06c6f8f8ebe30288495848b480e54a0c0eedde817ff89e2d",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b56.exe",
-  "portable_sha256": "e33383144156705a527252f254fd4a911e6e835825929e9c6d1ecfad65d932b9"
+  "sha256": "d90df75fd6c395d36c80056cb0ce2fb10e5598962ad64b15081bb43b21e88d36",
+  "installer_sha256": "d90df75fd6c395d36c80056cb0ce2fb10e5598962ad64b15081bb43b21e88d36",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b57.exe",
+  "portable_sha256": "8e0fa81760f8142bf4486fe78c279872c6f4dd963536c3902720d7d6be2be1d1"
 }
