@@ -1,11 +1,11 @@
 {
   "version": "244.0",
-  "build": 65,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b65.exe",
-  "notes": "v244.0 build 65: Added 11 MSP tools across NetOps (VoIP/Teams Jitter & MOS, Path-MTU, Browser-Free WAN Speed Test, 15-RBL Email Blacklist & SMTP STARTTLS, DNS Propagation & Split-Brain checker, SPF 10-Lookup Validator & DKIM finder, Client SSL Watchlist, VPN Subnet Collision check) and SysAdmin (Windows License/OEM Key/1-Click OEM Warranty, SharePoint/OneDrive Migration Blocker Scanner, User Profile Bloat & Stale Profile Analyzer, NTFS Folder ACL Inspector) + User Guide update.",
+  "build": 66,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b66.exe",
+  "notes": "v244.0 build 66: Upgraded WAN Speed Test (50 MB down + 20 MB up), fixed VPN Check APIPA 169.254.x.x false collisions, polished NetOps RBL/DNS/SPF layout with Run All 3, and integrated Asset/Licensing/Warranty, Firewall Matrix, VPN Health, User Profile Bloat, and Printers into CLI HTML/PDF/JSON reports.",
   "force_update": false,
-  "sha256": "a51d0aa01a7156607ded4684d1709330a28c5f5269eba6bf1420f6ff868a1023",
-  "installer_sha256": "a51d0aa01a7156607ded4684d1709330a28c5f5269eba6bf1420f6ff868a1023",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b65.exe",
-  "portable_sha256": "1a7e197c8fd5fa4300cce562aa9921371a6f77ed53e2694005eb294dc3cce0e1"
+  "sha256": "7848308b7694e83677fbfa20d844365af33511e19268ac07cfb80e87829e6fc1",
+  "installer_sha256": "7848308b7694e83677fbfa20d844365af33511e19268ac07cfb80e87829e6fc1",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b66.exe",
+  "portable_sha256": "f50b5391d955905aff350f6ff33e0233dd02a49219f8bde8efdf23bb54411c3c"
 }
