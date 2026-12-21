@@ -1,11 +1,11 @@
 {
   "version": "244.0",
-  "build": 66,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b66.exe",
-  "notes": "v244.0 build 66: Upgraded WAN Speed Test (50 MB down + 20 MB up), fixed VPN Check APIPA 169.254.x.x false collisions, polished NetOps RBL/DNS/SPF layout with Run All 3, and integrated Asset/Licensing/Warranty, Firewall Matrix, VPN Health, User Profile Bloat, and Printers into CLI HTML/PDF/JSON reports.",
+  "build": 67,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b67.exe",
+  "notes": "v244.0 build 67: Fixed License & Warranty WMI timeout via server-side WQL filter, fixed User Profile Bloat accuracy (single-pass scan + NTUSER.DAT filter to exclude temp/container folders), fixed UTF-8/CP437 mojibake across SysAdmin PowerShell tools (Print/USB & gpresult), and filtered empty (default) HKLM Run entries.",
   "force_update": false,
-  "sha256": "7848308b7694e83677fbfa20d844365af33511e19268ac07cfb80e87829e6fc1",
-  "installer_sha256": "7848308b7694e83677fbfa20d844365af33511e19268ac07cfb80e87829e6fc1",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b66.exe",
-  "portable_sha256": "f50b5391d955905aff350f6ff33e0233dd02a49219f8bde8efdf23bb54411c3c"
+  "sha256": "ec33bb53ebb7d91182f0a217a25077af3041dd342101ea549a7ce5337e7b438f",
+  "installer_sha256": "ec33bb53ebb7d91182f0a217a25077af3041dd342101ea549a7ce5337e7b438f",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b67.exe",
+  "portable_sha256": "70c73c867fb16ff95ab685024837b6016651f88e7be7701d9c5258ddf459d507"
 }
