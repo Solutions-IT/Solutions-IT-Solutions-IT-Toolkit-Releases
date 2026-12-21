@@ -1,11 +1,11 @@
 {
   "version": "247.0",
-  "build": 83,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/SITTOOLKIT-Setup-247.0.b83.exe",
-  "notes": "Repair tab upgrades: stripped DISM/SFC progress-bar spam and expanded Servicing Output Console height; formatted PendingFileRenameOperations into clean DELETE/RENAME badges with Copy button; expanded Bloat Cleaner to 18 parallel Windows Disk Cleanup & MSP targets (User Temp, Delivery Opt, Recycle Bin, DirectX/Thumbnails, Setup/Defender logs, Edge/Chrome Cache Only, Intune/WinGet, Office/Teams, Windows.old, hiberfil.sys) with Clean Selected, Clean All Safe, Clean WinSxS & cleanmgr launcher.",
+  "build": 84,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/SITTOOLKIT-Setup-247.0.b84.exe",
+  "notes": "User Guide cleanup: updated New PC Handover playbook (Repair -> Quick Fixes), Datto RMM output summary (19 forensic artifacts, report.pdf & MSP/Repair/Server JSONs), and Repair/Server Ops/Toolbox section header.",
   "force_update": false,
-  "sha256": "301c473b6fc4508de2d0f24d8cbed1911979761083a887937aa7be50426e3f2c",
-  "installer_sha256": "301c473b6fc4508de2d0f24d8cbed1911979761083a887937aa7be50426e3f2c",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/ITToolkit-247.0.b83.exe",
-  "portable_sha256": "af7c4241cde93b015bd61ac2226118ec99054f09c7bacfa40cd08a2140044b67"
+  "sha256": "11d21531da865b51fb0ea69d45232eed0c1fb944e4589c88942be423dd4ae70d",
+  "installer_sha256": "11d21531da865b51fb0ea69d45232eed0c1fb944e4589c88942be423dd4ae70d",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/ITToolkit-247.0.b84.exe",
+  "portable_sha256": "e4942d1d76e456aacd29e6f1d0e85420f6f5a0ff1fbe0daea1c5c90c0916f7cc"
 }
