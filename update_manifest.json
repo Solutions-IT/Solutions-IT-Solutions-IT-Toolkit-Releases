@@ -1,11 +1,11 @@
 {
   "version": "247.0",
-  "build": 82,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/SITTOOLKIT-Setup-247.0.b82.exe",
-  "notes": "v247.0 Tab Reorganization: Moved Roles & Health to Server Ops (1st tab w/ PDF export), merged Windows Update Manager (KPIs, PDF export, Copy Report, Category chips, Hide Store Apps) & 19 Quick Fixes into Repair, moved Network Toolkit (Ping/DNS/Telnet/Subnet/WoL) & Multi-Host Ping Monitor into NetOps, streamlined Diagnostics (5 L1 inspection tabs) & Workbench (5 engineer desk tabs), and updated Quick Search (Ctrl+K), Local Hub links & User Guide.",
+  "build": 83,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/SITTOOLKIT-Setup-247.0.b83.exe",
+  "notes": "Repair tab upgrades: stripped DISM/SFC progress-bar spam and expanded Servicing Output Console height; formatted PendingFileRenameOperations into clean DELETE/RENAME badges with Copy button; expanded Bloat Cleaner to 18 parallel Windows Disk Cleanup & MSP targets (User Temp, Delivery Opt, Recycle Bin, DirectX/Thumbnails, Setup/Defender logs, Edge/Chrome Cache Only, Intune/WinGet, Office/Teams, Windows.old, hiberfil.sys) with Clean Selected, Clean All Safe, Clean WinSxS & cleanmgr launcher.",
   "force_update": false,
-  "sha256": "0ecf364d55fb7ba84cf4a4b85b7e5997399682105bbd471edcc2df03c28722d4",
-  "installer_sha256": "0ecf364d55fb7ba84cf4a4b85b7e5997399682105bbd471edcc2df03c28722d4",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/ITToolkit-247.0.b82.exe",
-  "portable_sha256": "e57df0124cb02e9232f387927de7e801b4e69f3f88167901331cdeb5c779f44c"
+  "sha256": "301c473b6fc4508de2d0f24d8cbed1911979761083a887937aa7be50426e3f2c",
+  "installer_sha256": "301c473b6fc4508de2d0f24d8cbed1911979761083a887937aa7be50426e3f2c",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/ITToolkit-247.0.b83.exe",
+  "portable_sha256": "af7c4241cde93b015bd61ac2226118ec99054f09c7bacfa40cd08a2140044b67"
 }
