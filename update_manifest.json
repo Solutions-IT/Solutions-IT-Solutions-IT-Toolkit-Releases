@@ -1,11 +1,11 @@
 {
   "version": "244.0",
-  "build": 71,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b71.exe",
-  "notes": "v244.0 build 71: Redesigned Settings into 5 clean sub-tabs (General & Themes, MSP Branding & Defaults, Catalog & Repos, Folders & APIs, Datto RMM & Audit), added NetOps/Identity/SysAdmin to Default Startup Tab, and wired custom MSP Company Name + PNG Logo for PDF reports, configurable Idle Auto-Lock Timeout (15m/30m/60m/120m/Off), and default SSL Watchlist & Multi-Ping hosts.",
+  "build": 72,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b72.exe",
+  "notes": "v244.0 build 72: Upgraded SecOps CVE / KEV tab into a full Live CISA KEV Feed Tracker with MSP stack vendor filter chips (Fortinet, Cisco, Microsoft, Ubiquiti, Adobe, Google, VMware, Apple, SonicWall, Ivanti), Ransomware-Only toggle, live search, 1-click Inspect (NVD CVSS + patch refs), and 1-click Copy Autotask Advisory.",
   "force_update": false,
-  "sha256": "c3adf8d8cdbe7425495b39a4272f4c7470873e02216c8880155d563cbc6a800f",
-  "installer_sha256": "c3adf8d8cdbe7425495b39a4272f4c7470873e02216c8880155d563cbc6a800f",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b71.exe",
-  "portable_sha256": "18e01694f20278d4a80f96a18cfdd82098109be7c564890443ee7e4d86c8c6d9"
+  "sha256": "e00d6c0ff127229fd42626431500bf7800752abd4e5d2dc836248aeb5a40c0dc",
+  "installer_sha256": "e00d6c0ff127229fd42626431500bf7800752abd4e5d2dc836248aeb5a40c0dc",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b72.exe",
+  "portable_sha256": "774d4df15ed05f75fa845755710aec659b2f8f681d1f7637c45da2e1d6fee4d7"
 }
