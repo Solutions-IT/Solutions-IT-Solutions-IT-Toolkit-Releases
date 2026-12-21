@@ -1,11 +1,11 @@
 {
   "version": "244.0",
-  "build": 70,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b70.exe",
-  "notes": "v244.0 build 70: Fixed WAN Speed Test timeout via streaming 10s/50MB download + 10MB upload + browser User-Agent; fixed LAN Scanner showing real os.Hostname() instead of host.docker.internal for THIS PC + expanded OUI vendor DB (Intel, Xiaomi, TP-Link, Netgear, ASUS, MikroTik, DrayTek, SonicWall, Sophos, WatchGuard, Raspberry Pi, Google, Sonos); upgraded Workbench Password Gen to 2-column layout with Quick MSP Presets.",
+  "build": 71,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b71.exe",
+  "notes": "v244.0 build 71: Redesigned Settings into 5 clean sub-tabs (General & Themes, MSP Branding & Defaults, Catalog & Repos, Folders & APIs, Datto RMM & Audit), added NetOps/Identity/SysAdmin to Default Startup Tab, and wired custom MSP Company Name + PNG Logo for PDF reports, configurable Idle Auto-Lock Timeout (15m/30m/60m/120m/Off), and default SSL Watchlist & Multi-Ping hosts.",
   "force_update": false,
-  "sha256": "0c45d91c96d81449ab7cd0fbc74faa3d4d80bc0ada3e03536d2e830a69ae30fc",
-  "installer_sha256": "0c45d91c96d81449ab7cd0fbc74faa3d4d80bc0ada3e03536d2e830a69ae30fc",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b70.exe",
-  "portable_sha256": "318ec5b3cd085a19df0a99b0685d523c7a78eb8e3d080554dc4bb8040c7c7ee6"
+  "sha256": "c3adf8d8cdbe7425495b39a4272f4c7470873e02216c8880155d563cbc6a800f",
+  "installer_sha256": "c3adf8d8cdbe7425495b39a4272f4c7470873e02216c8880155d563cbc6a800f",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b71.exe",
+  "portable_sha256": "18e01694f20278d4a80f96a18cfdd82098109be7c564890443ee7e4d86c8c6d9"
 }
