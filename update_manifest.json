@@ -1,11 +1,11 @@
 {
   "version": "246.0",
-  "build": 79,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/SITTOOLKIT-Setup-246.0.b79.exe",
-  "notes": "Quick Search (Ctrl+K) upgraded with full v242-v246 tool & sub-tab deep-linking, keyword aliases, Lock Toolkit action, and User Guide overlay fix; Windows Update History upgraded to fetch 250 entries, classify OS/KB/Defender/Driver/Store Apps, collapse same-day repeats (xN), and hide Microsoft Store app spam by default in Diagnostics & Repair.",
+  "build": 80,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/SITTOOLKIT-Setup-246.0.b80.exe",
+  "notes": "Fixed SecOps CISA KEV $effect infinite retry loop on fetch error (added untrack + one-shot guard) and removed duplicate concurrent Local Hub load() on tab switch.",
   "force_update": false,
-  "sha256": "193a601a45f5bea89d978e1c7ea047b701f19fc1f370eb53189307dffb01b769",
-  "installer_sha256": "193a601a45f5bea89d978e1c7ea047b701f19fc1f370eb53189307dffb01b769",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/ITToolkit-246.0.b79.exe",
-  "portable_sha256": "c8497b47d170addbc21b23009673f9410d23c8614728262282a7f57f9e4f3cd3"
+  "sha256": "93155bf300f47dc74016e258c4da636b1e42f1b0f5b3da4935790ea304d4b98d",
+  "installer_sha256": "93155bf300f47dc74016e258c4da636b1e42f1b0f5b3da4935790ea304d4b98d",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/ITToolkit-246.0.b80.exe",
+  "portable_sha256": "b73cdea88d2a050853b80f9075aef5f8f475b3c9eab2f5337dbd6097692996dd"
 }
