@@ -1,11 +1,11 @@
 {
   "version": "244.0",
-  "build": 69,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b69.exe",
-  "notes": "v244.0 build 69: Upgraded LAN Scanner to Advanced IP Scanner-style discovery \u2014 fixed default subnet picking physical Wi-Fi/Ethernet instead of Hyper-V vEthernet, added local adapter/subnet picker dropdown, native Windows SendARP (iphlpapi.dll) Layer-2 discovery to find firewalled Windows PCs, IP range support (e.g. 192.168.1.1-254), 11-port scan + HTTP title banner grab + Device Type classification, filter chips, CSV export, and 1-click Web/RDP/SSH/SMB/WoL/Copy actions.",
+  "build": 70,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b70.exe",
+  "notes": "v244.0 build 70: Fixed WAN Speed Test timeout via streaming 10s/50MB download + 10MB upload + browser User-Agent; fixed LAN Scanner showing real os.Hostname() instead of host.docker.internal for THIS PC + expanded OUI vendor DB (Intel, Xiaomi, TP-Link, Netgear, ASUS, MikroTik, DrayTek, SonicWall, Sophos, WatchGuard, Raspberry Pi, Google, Sonos); upgraded Workbench Password Gen to 2-column layout with Quick MSP Presets.",
   "force_update": false,
-  "sha256": "83ec413355f345bf440070c91b4034b1705619e55d7b1d8c718ac4b7c3696d4c",
-  "installer_sha256": "83ec413355f345bf440070c91b4034b1705619e55d7b1d8c718ac4b7c3696d4c",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b69.exe",
-  "portable_sha256": "fa654508bb9c28f63b8abf61e99ce5d107c9f757f113b64f7ecc1d160f0f3054"
+  "sha256": "0c45d91c96d81449ab7cd0fbc74faa3d4d80bc0ada3e03536d2e830a69ae30fc",
+  "installer_sha256": "0c45d91c96d81449ab7cd0fbc74faa3d4d80bc0ada3e03536d2e830a69ae30fc",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b70.exe",
+  "portable_sha256": "318ec5b3cd085a19df0a99b0685d523c7a78eb8e3d080554dc4bb8040c7c7ee6"
 }
