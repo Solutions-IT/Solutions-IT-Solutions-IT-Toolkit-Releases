@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 61,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b61.exe",
-  "notes": "v243.0 build 61: Updated built-in User Guide with all new features from builds 56-60 (Software Role Bundles/Uninstall/Winget Search, Scripts Starred/Recent/Safety Badges/Clone, IR Triage DFIR collectors & Ticket stamping, Executive PDF/HTML upgrades, Local Hub, Multi-Ping Monitor & Auto-Fill Autotask Note).",
+  "build": 62,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b62.exe",
+  "notes": "v243.0 build 62: Upgraded Kits & Favorites with 4 built-in 1-click Field Kit presets (Onsite Field Engineer, Server & AD Rescue, Incident Response / SecOps, New Staff PC Setup), removable USB drive auto-detection, 1-click Install Starred Apps, Clear All Stars, and quick jump buttons.",
   "force_update": false,
-  "sha256": "acc3a642e54046fc506ef01b00f76b89d35bb5059f13224051f1e9a4ec9b8176",
-  "installer_sha256": "acc3a642e54046fc506ef01b00f76b89d35bb5059f13224051f1e9a4ec9b8176",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b61.exe",
-  "portable_sha256": "417814c2aaba85e69f68024973b5b4934c39febc1bcbe3783a871d3d7d862976"
+  "sha256": "50a20cc23ae7d71639674a77b7be8240976cc357ca8a9a88c2e4a5882c065b0a",
+  "installer_sha256": "50a20cc23ae7d71639674a77b7be8240976cc357ca8a9a88c2e4a5882c065b0a",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b62.exe",
+  "portable_sha256": "b3c9dc7d673a6d37ff68885c30a5e3010871dd0d157874a2f2819b1d2d5008fa"
 }
