@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 58,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b58.exe",
-  "notes": "v243.0 build 58: Upgraded standalone IR-Report HTML with executive header, Verdict pill, inline SVG score rings, Light/Dark & Copy Summary toggles, dark scrollbars, category filter chips, live search hit badges, syntax-highlighted artifact viewer, Wrap toggle, and Download .txt.",
+  "build": 59,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b59.exe",
+  "notes": "v243.0 build 59: Upgraded Software tab (Role Bundles, Silent Uninstall, Live Winget Search, Sort/Refresh/Copy List), Scripts tab (Starred & Recent Runs, Read-Only vs Modifies-System safety badges, Clone Script, Save Output .txt), Local Hub (Saved HTML/PDF/ZIP Reports browser, storage usage cards, Clean >30d), Workbench (Multi-Host Live Ping Monitor & Auto-Fill Autotask Note), and fixed top-right logo clipping.",
   "force_update": false,
-  "sha256": "37bdbf09c2ad27699caa0f045d4bd611bb23e5a1474baabd4e1e3a051bc946a7",
-  "installer_sha256": "37bdbf09c2ad27699caa0f045d4bd611bb23e5a1474baabd4e1e3a051bc946a7",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b58.exe",
-  "portable_sha256": "79f2af26f3eb555ef8f0d8bc3428baf98f0a4499bb3971e4b7ce642eb4bb1d37"
+  "sha256": "3830db464e27af51061edfab65527fd29b746d30bd98e1b9f1ce1c44319e9485",
+  "installer_sha256": "3830db464e27af51061edfab65527fd29b746d30bd98e1b9f1ce1c44319e9485",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b59.exe",
+  "portable_sha256": "bbb2dc6f64d9da8a4045fc668f4a56a2858443cd14eafecfde23e92397a15041"
 }
