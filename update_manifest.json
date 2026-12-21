@@ -1,11 +1,11 @@
 {
   "version": "243.0",
-  "build": 60,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b60.exe",
-  "notes": "v243.0 build 60: Fixed duplicate Search Winget / Refresh / Copy List buttons in Software Catalog header.",
+  "build": 61,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b61.exe",
+  "notes": "v243.0 build 61: Updated built-in User Guide with all new features from builds 56-60 (Software Role Bundles/Uninstall/Winget Search, Scripts Starred/Recent/Safety Badges/Clone, IR Triage DFIR collectors & Ticket stamping, Executive PDF/HTML upgrades, Local Hub, Multi-Ping Monitor & Auto-Fill Autotask Note).",
   "force_update": false,
-  "sha256": "f07b85424a5a2c4d4bbe2e0333fc6cd1687a7ae14a8f0d81fbfdc715c25a698c",
-  "installer_sha256": "f07b85424a5a2c4d4bbe2e0333fc6cd1687a7ae14a8f0d81fbfdc715c25a698c",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b60.exe",
-  "portable_sha256": "2b0e1370089d095e0a46edb86ea8b93b75467afe32000b4a3238a974d6d8fc4b"
+  "sha256": "acc3a642e54046fc506ef01b00f76b89d35bb5059f13224051f1e9a4ec9b8176",
+  "installer_sha256": "acc3a642e54046fc506ef01b00f76b89d35bb5059f13224051f1e9a4ec9b8176",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b61.exe",
+  "portable_sha256": "417814c2aaba85e69f68024973b5b4934c39febc1bcbe3783a871d3d7d862976"
 }
