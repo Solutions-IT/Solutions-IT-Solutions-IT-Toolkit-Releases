@@ -1,11 +1,11 @@
 {
-  "version": "246.0",
-  "build": 81,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/SITTOOLKIT-Setup-246.0.b81.exe",
-  "notes": "Added Relaunch as Administrator (UAC) to Lock Screen Standard \u00b7 Elevate pill and Quick Search (Ctrl+K), and updated User Guide for Quick Search deep-linking, UAC elevation, and Windows Update History filtering/collapsing.",
+  "version": "247.0",
+  "build": 82,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/SITTOOLKIT-Setup-247.0.b82.exe",
+  "notes": "v247.0 Tab Reorganization: Moved Roles & Health to Server Ops (1st tab w/ PDF export), merged Windows Update Manager (KPIs, PDF export, Copy Report, Category chips, Hide Store Apps) & 19 Quick Fixes into Repair, moved Network Toolkit (Ping/DNS/Telnet/Subnet/WoL) & Multi-Host Ping Monitor into NetOps, streamlined Diagnostics (5 L1 inspection tabs) & Workbench (5 engineer desk tabs), and updated Quick Search (Ctrl+K), Local Hub links & User Guide.",
   "force_update": false,
-  "sha256": "2e5de4f775978ae9df040cc2d87050080adc4333d4503d2700d8e472b22c9cc3",
-  "installer_sha256": "2e5de4f775978ae9df040cc2d87050080adc4333d4503d2700d8e472b22c9cc3",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/ITToolkit-246.0.b81.exe",
-  "portable_sha256": "97d1ed99f4dbe551a9776b8dedc5afb9f3d1773834d67027bfbfb89ec5ec26b0"
+  "sha256": "0ecf364d55fb7ba84cf4a4b85b7e5997399682105bbd471edcc2df03c28722d4",
+  "installer_sha256": "0ecf364d55fb7ba84cf4a4b85b7e5997399682105bbd471edcc2df03c28722d4",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v247.0/ITToolkit-247.0.b82.exe",
+  "portable_sha256": "e57df0124cb02e9232f387927de7e801b4e69f3f88167901331cdeb5c779f44c"
 }
