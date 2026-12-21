@@ -1,11 +1,11 @@
 {
   "version": "245.0",
-  "build": 73,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b73.exe",
-  "notes": "v245.0: Added 3 major suites \u2014 (1) Repair (Windows Update Center, Pause/Resume & WU Cache Reset, DISM/WinSxS cleaner, SFC + CBS.log Error Extractor, Online CHKDSK/WMI/AppX, Why is Reboot Pending? inspector, VSS Shadow Copy Manager, Safe Bloat Cleaner); (2) Server Ops & Rescue with live auto-detected role dots (SMB Open Files/Sessions, RDS Session Manager/Broadcast/Shadow, AD/DC Replication & GPO Tracker, Hyper-V VM Control, DHCP Leases & DNS Forwarders, IIS App Pools/Certs & SQL .mdf/.ldf Log Bloat); (3) Toolbox (Port & Restart-Manager File Lock Finder, BSOD Minidump Analyzer, 3rd-Party Driver Auditor, Sysinternals Live Launcher, USSF Silent Switch Finder, Windows/MSI/Intune Error Code Decoder, Offline Cert/JSON/Cron/Epoch/GUID Lab). Enhanced --cli report (Reboot Blockers, Bloat Summary, SQL Log Health) and updated User Guide.",
+  "build": 74,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b74.exe",
+  "notes": "v245.0 build 74: Enhanced Lock Screen with Caps Lock ON warning, dynamic idle auto-lock timeout text, Hostname/Admin/Online context pills, optional Engineer Name/Initials (stamps audit log & PDF reports), ambient glow + shake animation on error, and Per-Install Custom Passphrase override in Settings with hidden Team Master Recovery Reset (Ctrl+Shift+R or Shift+Click lock badge).",
   "force_update": false,
-  "sha256": "cdc3a3d6b9418ff557d68421fbbcfecd2dd4a8bb8657d6024784458921c49757",
-  "installer_sha256": "cdc3a3d6b9418ff557d68421fbbcfecd2dd4a8bb8657d6024784458921c49757",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b73.exe",
-  "portable_sha256": "d99c97e9d5341d3b62f381671aa65a0d27e09a8d4533141ced90a1b3403c3d32"
+  "sha256": "263d3345723024f0f58a1cff00b07a0ec609fd6995b9cbd961a1289cf3b279e6",
+  "installer_sha256": "263d3345723024f0f58a1cff00b07a0ec609fd6995b9cbd961a1289cf3b279e6",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b74.exe",
+  "portable_sha256": "23fe5359bffe131a020906716cca2decec73c804283cd68bec9c192e4aef46b9"
 }
