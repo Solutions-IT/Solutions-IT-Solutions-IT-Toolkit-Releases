@@ -1,11 +1,11 @@
 {
-  "version": "245.0",
-  "build": 77,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b77.exe",
-  "notes": "v245.0 build 77: Fixed User Profile Bloat so Downloads & AppData are always scanned first before dot-folders, added 2 missing Microsoft Defender ASR rule names (Block Safe Mode reboot & Block Webshell creation for Servers), tightened PDF Executive Health Scorecard detail lines so none clip, and expanded Wi-Fi block cap to 1200 chars.",
+  "version": "246.0",
+  "build": 78,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/SITTOOLKIT-Setup-246.0.b78.exe",
+  "notes": "v246.0: Added Report & Triage Diff Engine + Multi-Run Trend Chart inside Local Hub (Compare any two local folders or external Datto RMM report.zip/IR-Triage_*.zip bundles, delta KPI cards with before/after bars, categorized Improved/Regressed/Changed breakdown across System/Posture/Defender/Patching/Roles/AI/Services/Firewall/SQL/Bloat, SHA-256 IR artifact line diffs, SVG multi-run trend chart, Copy Autotask Changelog, and Export Branded Comparison PDF). Fixed Local Hub storage stats to include Datto RMM Reports folder, aligned UTF-8 encoding in secops runPS, cleaned dead deadline arg in scanProfileSizes, replaced WQL printer filter with Where-Object for apostrophe safety, and updated User Guide.",
   "force_update": false,
-  "sha256": "18ef0a47a18f0e0a06e14e104f1db8292a002e755491f279bb89fa810db8f890",
-  "installer_sha256": "18ef0a47a18f0e0a06e14e104f1db8292a002e755491f279bb89fa810db8f890",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b77.exe",
-  "portable_sha256": "372dec06f7efa9c2d38e6747836559cb154a296b6e4799dfa7216a240fcc5fbb"
+  "sha256": "bb08b5a02195458d426e3c6bdab5776e16d56a428fd744270ee0ac4995576cba",
+  "installer_sha256": "bb08b5a02195458d426e3c6bdab5776e16d56a428fd744270ee0ac4995576cba",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/ITToolkit-246.0.b78.exe",
+  "portable_sha256": "eca2cac54f2755ee63650a333c2ea35997bdfe70ff1c5cd395e526adb2320f3f"
 }
