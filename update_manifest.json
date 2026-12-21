@@ -1,11 +1,11 @@
 {
-  "version": "243.0",
-  "build": 63,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/SITTOOLKIT-Setup-243.0.b63.exe",
-  "notes": "v243.0 build 63: Updated User Guide with Kits & Favorites built-in Field Kit presets, removable USB drive auto-detection, and 1-click Install Starred Apps.",
+  "version": "244.0",
+  "build": 64,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b64.exe",
+  "notes": "v244.0 build 64: Added 3 new MSP powerhouse tabs \u2014 NetOps (LAN Scanner with MAC OUI vendors & open ports, 16-target MSP/M365 Firewall Matrix, VLSM/VLAN Planner), Identity (RSAT-free ADSI User Console, 1-click Unlock, Group Compare, Event 4740 Lockout Source Finder, M365 Tenant Inspector), and SysAdmin (BitLocker Recovery Keys & Suspend, Disk Benchmark, Visual Robocopy Builder, Autopilot HWID CSV, New-PC Handover Certificate PDF, Pre-Wipe Drivers/Wi-Fi Export, Hosts/Startup/PATH/GPO, Printers & Peripherals).",
   "force_update": false,
-  "sha256": "2b357debfd3bf5a684944611d1501101ddad978de157c71e9a46a2741c0cd40c",
-  "installer_sha256": "2b357debfd3bf5a684944611d1501101ddad978de157c71e9a46a2741c0cd40c",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v243.0/ITToolkit-243.0.b63.exe",
-  "portable_sha256": "23833a3ac32eed6f2e6a0f17d043ff1087f35f5cbdead06904aa73564b502295"
+  "sha256": "20e122ed6528f9aba36ae118153c3e6663769a0d9060c802cf530192903c763a",
+  "installer_sha256": "20e122ed6528f9aba36ae118153c3e6663769a0d9060c802cf530192903c763a",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b64.exe",
+  "portable_sha256": "821f85636cffc6cbc120336ecf856968175da670e17af434ca03c9f331122304"
 }
