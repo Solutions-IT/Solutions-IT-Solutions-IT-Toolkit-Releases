@@ -1,11 +1,11 @@
 {
   "version": "245.0",
-  "build": 75,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b75.exe",
-  "notes": "v245.0 build 75: Updated User Guide with configurable idle auto-lock, Lock Screen Engineer Name/Initials PDF & audit stamping, per-install Custom Passphrase, and hidden Master Recovery Reset (Ctrl+Shift+R / Shift+Click).",
+  "build": 76,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b76.exe",
+  "notes": "v245.0 build 76: Report visual polish \u2014 fixed PDF banner title clipping ('Endpoint Audit & IR Report'), formatted Defender Full Scan 'Never completed' in HTML report, fixed Raw Artifact summary flex alignment, and unified IR Triage 'Hunting' category filter chips.",
   "force_update": false,
-  "sha256": "8933ec06c0da37dbca27e4a50a7c7b74bf81c68bd9efabd4fd8ce01eae838aba",
-  "installer_sha256": "8933ec06c0da37dbca27e4a50a7c7b74bf81c68bd9efabd4fd8ce01eae838aba",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b75.exe",
-  "portable_sha256": "580bffffe739b6f44c5486594b3d3c704585cf638d4dcc115bd0953350855c1c"
+  "sha256": "ffc919aed3f139b88a474244c9f41e4add4ac4b1ebbcacff5f0c1bc2ba19a145",
+  "installer_sha256": "ffc919aed3f139b88a474244c9f41e4add4ac4b1ebbcacff5f0c1bc2ba19a145",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b76.exe",
+  "portable_sha256": "c68deb9921aaebd191a91533f6d5286ac7e1714ae42c9ae246cb505eb90eaf23"
 }
