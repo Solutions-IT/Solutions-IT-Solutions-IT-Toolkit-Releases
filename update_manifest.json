@@ -1,11 +1,11 @@
 {
   "version": "245.0",
-  "build": 76,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b76.exe",
-  "notes": "v245.0 build 76: Report visual polish \u2014 fixed PDF banner title clipping ('Endpoint Audit & IR Report'), formatted Defender Full Scan 'Never completed' in HTML report, fixed Raw Artifact summary flex alignment, and unified IR Triage 'Hunting' category filter chips.",
+  "build": 77,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b77.exe",
+  "notes": "v245.0 build 77: Fixed User Profile Bloat so Downloads & AppData are always scanned first before dot-folders, added 2 missing Microsoft Defender ASR rule names (Block Safe Mode reboot & Block Webshell creation for Servers), tightened PDF Executive Health Scorecard detail lines so none clip, and expanded Wi-Fi block cap to 1200 chars.",
   "force_update": false,
-  "sha256": "ffc919aed3f139b88a474244c9f41e4add4ac4b1ebbcacff5f0c1bc2ba19a145",
-  "installer_sha256": "ffc919aed3f139b88a474244c9f41e4add4ac4b1ebbcacff5f0c1bc2ba19a145",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b76.exe",
-  "portable_sha256": "c68deb9921aaebd191a91533f6d5286ac7e1714ae42c9ae246cb505eb90eaf23"
+  "sha256": "18ef0a47a18f0e0a06e14e104f1db8292a002e755491f279bb89fa810db8f890",
+  "installer_sha256": "18ef0a47a18f0e0a06e14e104f1db8292a002e755491f279bb89fa810db8f890",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b77.exe",
+  "portable_sha256": "372dec06f7efa9c2d38e6747836559cb154a296b6e4799dfa7216a240fcc5fbb"
 }
