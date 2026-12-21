@@ -1,11 +1,11 @@
 {
   "version": "244.0",
-  "build": 64,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b64.exe",
-  "notes": "v244.0 build 64: Added 3 new MSP powerhouse tabs \u2014 NetOps (LAN Scanner with MAC OUI vendors & open ports, 16-target MSP/M365 Firewall Matrix, VLSM/VLAN Planner), Identity (RSAT-free ADSI User Console, 1-click Unlock, Group Compare, Event 4740 Lockout Source Finder, M365 Tenant Inspector), and SysAdmin (BitLocker Recovery Keys & Suspend, Disk Benchmark, Visual Robocopy Builder, Autopilot HWID CSV, New-PC Handover Certificate PDF, Pre-Wipe Drivers/Wi-Fi Export, Hosts/Startup/PATH/GPO, Printers & Peripherals).",
+  "build": 65,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/SITTOOLKIT-Setup-244.0.b65.exe",
+  "notes": "v244.0 build 65: Added 11 MSP tools across NetOps (VoIP/Teams Jitter & MOS, Path-MTU, Browser-Free WAN Speed Test, 15-RBL Email Blacklist & SMTP STARTTLS, DNS Propagation & Split-Brain checker, SPF 10-Lookup Validator & DKIM finder, Client SSL Watchlist, VPN Subnet Collision check) and SysAdmin (Windows License/OEM Key/1-Click OEM Warranty, SharePoint/OneDrive Migration Blocker Scanner, User Profile Bloat & Stale Profile Analyzer, NTFS Folder ACL Inspector) + User Guide update.",
   "force_update": false,
-  "sha256": "20e122ed6528f9aba36ae118153c3e6663769a0d9060c802cf530192903c763a",
-  "installer_sha256": "20e122ed6528f9aba36ae118153c3e6663769a0d9060c802cf530192903c763a",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b64.exe",
-  "portable_sha256": "821f85636cffc6cbc120336ecf856968175da670e17af434ca03c9f331122304"
+  "sha256": "a51d0aa01a7156607ded4684d1709330a28c5f5269eba6bf1420f6ff868a1023",
+  "installer_sha256": "a51d0aa01a7156607ded4684d1709330a28c5f5269eba6bf1420f6ff868a1023",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v244.0/ITToolkit-244.0.b65.exe",
+  "portable_sha256": "1a7e197c8fd5fa4300cce562aa9921371a6f77ed53e2694005eb294dc3cce0e1"
 }
