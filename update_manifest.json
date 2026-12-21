@@ -1,11 +1,11 @@
 {
   "version": "245.0",
-  "build": 74,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b74.exe",
-  "notes": "v245.0 build 74: Enhanced Lock Screen with Caps Lock ON warning, dynamic idle auto-lock timeout text, Hostname/Admin/Online context pills, optional Engineer Name/Initials (stamps audit log & PDF reports), ambient glow + shake animation on error, and Per-Install Custom Passphrase override in Settings with hidden Team Master Recovery Reset (Ctrl+Shift+R or Shift+Click lock badge).",
+  "build": 75,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/SITTOOLKIT-Setup-245.0.b75.exe",
+  "notes": "v245.0 build 75: Updated User Guide with configurable idle auto-lock, Lock Screen Engineer Name/Initials PDF & audit stamping, per-install Custom Passphrase, and hidden Master Recovery Reset (Ctrl+Shift+R / Shift+Click).",
   "force_update": false,
-  "sha256": "263d3345723024f0f58a1cff00b07a0ec609fd6995b9cbd961a1289cf3b279e6",
-  "installer_sha256": "263d3345723024f0f58a1cff00b07a0ec609fd6995b9cbd961a1289cf3b279e6",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b74.exe",
-  "portable_sha256": "23fe5359bffe131a020906716cca2decec73c804283cd68bec9c192e4aef46b9"
+  "sha256": "8933ec06c0da37dbca27e4a50a7c7b74bf81c68bd9efabd4fd8ce01eae838aba",
+  "installer_sha256": "8933ec06c0da37dbca27e4a50a7c7b74bf81c68bd9efabd4fd8ce01eae838aba",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v245.0/ITToolkit-245.0.b75.exe",
+  "portable_sha256": "580bffffe739b6f44c5486594b3d3c704585cf638d4dcc115bd0953350855c1c"
 }
