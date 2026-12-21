@@ -1,11 +1,11 @@
 {
   "version": "246.0",
-  "build": 80,
-  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/SITTOOLKIT-Setup-246.0.b80.exe",
-  "notes": "Fixed SecOps CISA KEV $effect infinite retry loop on fetch error (added untrack + one-shot guard) and removed duplicate concurrent Local Hub load() on tab switch.",
+  "build": 81,
+  "installer_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/SITTOOLKIT-Setup-246.0.b81.exe",
+  "notes": "Added Relaunch as Administrator (UAC) to Lock Screen Standard \u00b7 Elevate pill and Quick Search (Ctrl+K), and updated User Guide for Quick Search deep-linking, UAC elevation, and Windows Update History filtering/collapsing.",
   "force_update": false,
-  "sha256": "93155bf300f47dc74016e258c4da636b1e42f1b0f5b3da4935790ea304d4b98d",
-  "installer_sha256": "93155bf300f47dc74016e258c4da636b1e42f1b0f5b3da4935790ea304d4b98d",
-  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/ITToolkit-246.0.b80.exe",
-  "portable_sha256": "b73cdea88d2a050853b80f9075aef5f8f475b3c9eab2f5337dbd6097692996dd"
+  "sha256": "2e5de4f775978ae9df040cc2d87050080adc4333d4503d2700d8e472b22c9cc3",
+  "installer_sha256": "2e5de4f775978ae9df040cc2d87050080adc4333d4503d2700d8e472b22c9cc3",
+  "portable_url": "https://github.com/Solutions-IT/Solutions-IT-Solutions-IT-Toolkit-Releases/releases/download/v246.0/ITToolkit-246.0.b81.exe",
+  "portable_sha256": "97d1ed99f4dbe551a9776b8dedc5afb9f3d1773834d67027bfbfb89ec5ec26b0"
 }
